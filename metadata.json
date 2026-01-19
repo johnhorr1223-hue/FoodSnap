@@ -1,0 +1,7 @@
+{
+  "name": "Copy of NutriSnap",
+  "description": "AI-powered calorie tracking and food analysis application.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
